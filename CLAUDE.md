@@ -68,8 +68,8 @@ text-in/problems-out; `job_status.py` is the status CLI.
 
 ## Open items (do not re-ask; tracked in project memory)
 
-- The Phase 0 install gate (plugin visible in Claude Desktop's Code tab) has never been
-  run by a human. Product is NOT install-verified. Mention at most once per session.
+- The Phase 0 install gate is CLOSED: maintainer installed on the target Mac
+  (2026-08-12) and reported it went well. Product is install-verified.
 - The requirements conversation with the first user has not happened; Phase 4 of
   `docs/BUILD_PLAN.md` stays empty until it does.
 - Early public git history predates sanitization (home path, employer names in old
